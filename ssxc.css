@@ -1,0 +1,66 @@
+
+body {
+  margin: 0;
+  padding: 0;
+}
+.par {
+    display: flex;
+    flex-direction: row;
+}
+.shivpar{
+    margin-left: 70%;
+    margin-top: 15px;
+}
+.btns {
+    margin-left: 10px;
+    height: 40px;
+    border-radius: 10px;
+    background-color: black;
+    color: white;
+    cursor: pointer;
+
+}
+.Ss{
+    margin-left: 10px;
+    color: blue;
+}
+body {
+  margin: 0;
+  padding: 0;
+  background: linear-gradient(to right, #ff9966, #ff5e62, #fbc531, #4cd137);
+  background-size: 400% 400%;
+  animation: gradientBG 10s ease infinite;
+  height: 100vh;
+  color: white;
+}
+
+@keyframes gradientBG {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+.frd{
+    font-weight: bold;
+    font-family:"italic";
+}
+
+.btnss{
+    height: 50px;
+    width: 160px;
+    background-color: blue;
+    color: white;
+    font-weight: bold;
+    border-radius: 10px;
+    border-color: blueviolet;
+    cursor: pointer;
+}
+
+.the {
+  display: flex;
+  flex-direction: column;
+  justify-content: center; /* vertical centering */
+  align-items: center;
+  margin-top: 20%;     /* horizontal centering */
+             /* take full screen height */
+}
